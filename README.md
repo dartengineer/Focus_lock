@@ -1,5 +1,7 @@
 # FocusLock website
 
+**Live site: [focus-lock-app.vercel.app](https://focus-lock-app.vercel.app)** · [Privacy policy](https://focus-lock-app.vercel.app/privacy.html)
+
 The landing page for [FocusLock](https://github.com/dartengineer/Focus_lock/releases/latest), an Android app that blocks the apps you choose during the times you choose. It shows what the app does, offers the download, explains how to install it, and has the privacy policy. A live counter shows how many people have downloaded it.
 
 It's a plain static site: HTML, CSS and one JavaScript file. There's no build step.
