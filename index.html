@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FocusLock: lock distracting apps on Android</title>
+  <meta name="description" content="FocusLock blocks the apps you choose during the hours you choose, and makes it hard to cheat. Free for Android. No account, no ads, works offline.">
+  <meta name="theme-color" content="#0b1f1e">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <!-- Link previews (WhatsApp, X, Facebook...). The image is served from the GitHub repo, so it
+       works on any domain (Vercel's, or your own later). -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FocusLock: lock the apps that steal your hours">
+  <meta property="og:description" content="Pick the apps and the hours. FocusLock keeps them shut until time's up. Free for Android.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/dartengineer/Focus_lock/main/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/dartengineer/Focus_lock/main/assets/og-image.png">
+  <link rel="preload" href="assets/fonts/Manrope-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <span class="brand-tile"><img src="assets/logo-mark.svg" alt=""></span>
+      FocusLock
+    </a>
+    <a class="btn btn-aqua btn-small" href="https://github.com/dartengineer/Focus_lock/releases/latest/download/FocusLock.apk" data-download>Download</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <span class="eyebrow">Free for Android · No account needed</span>
+        <h1>Lock the apps that <em>steal your hours.</em></h1>
+        <p class="lead">Pick the apps that pull you away and the hours you want them gone. FocusLock keeps them shut until time's up, and makes it hard to cheat.</p>
+
+        <div class="download-row">
+          <a class="btn btn-aqua" href="https://github.com/dartengineer/Focus_lock/releases/latest/download/FocusLock.apk" data-download>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+            Download for Android
+          </a>
+          <span class="release-meta" data-release-meta>Android 7.0 or newer</span>
+        </div>
+        <p class="desktop-hint" data-desktop-hint>On a computer? Open this page on your Android phone to download and install FocusLock there.</p>
+
+        <div class="counter" data-counter hidden aria-live="polite">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span class="counter-number" data-count>0</span>
+          <span class="counter-label">downloads<br>and counting</span>
+        </div>
+      </div>
+
+      <div class="hero-phone">
+        <div class="phone"><img src="assets/screens/home.webp" width="720" height="1489" alt="FocusLock's home screen: YouTube and YT Music are locked now, 6 hours 16 minutes left."></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">How it works</span>
+        <h2>Three steps, then your phone stops pulling at you.</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="step-number">STEP 1</span>
+          <h3>Choose the apps</h3>
+          <p>Instagram, TikTok, YouTube, games: any app on your phone. An app can only be in one block, so your schedule never clashes.</p>
+        </div>
+        <div class="card">
+          <span class="step-number">STEP 2</span>
+          <h3>Set the hours</h3>
+          <p>Pick the times and the days, like 9 AM to 1 PM on weekdays. Blocks can run overnight too.</p>
+        </div>
+        <div class="card">
+          <span class="step-number">STEP 3</span>
+          <h3>Stay locked</h3>
+          <p>Open a blocked app and FocusLock covers it with a lock screen until the block ends.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="levels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Make cheating hard</span>
+        <h2>You choose how hard it is to get back in early.</h2>
+        <p>Every block has an unlock level. Pick one based on how hooked you are on those apps.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card level level-light">
+          <span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9.5 2.5h5"/></svg></span>
+          <span class="tag tag-light">Light</span>
+          <h3>Wait 60 seconds</h3>
+          <p>A countdown you have to sit through. Often that's long enough to change your mind.</p>
+        </div>
+        <div class="card level level-medium">
+          <span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M14 10h.01M17.5 10h.01M7.5 14h9"/></svg></span>
+          <span class="tag tag-medium">Medium</span>
+          <h3>Type a promise</h3>
+          <p>Type a long commitment sentence, word for word. Pasting is blocked.</p>
+        </div>
+        <div class="card level level-strict">
+          <span class="tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c1.8.7 3 2.4 3.5 5.2"/></svg></span>
+          <span class="tag tag-strict">Strict</span>
+          <h3>Ask a friend</h3>
+          <p>A friend sets a secret PIN on your phone. Only they can let you back in.</p>
+        </div>
+      </div>
+      <p class="note">An unlock lasts 5 minutes, then the lock comes back. Changing or deleting a running block costs the same challenge, so the app itself isn't a loophole.</p>
+    </div>
+  </section>
+
+  <section class="screens">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Inside the app</span>
+        <h2>Simple on purpose.</h2>
+      </div>
+      <div class="screens-row">
+        <figure class="screen">
+          <div class="phone"><img src="assets/screens/home.webp" width="720" height="1489" loading="lazy" alt="Home screen listing two blocks: YouTube and YT Music overnight, and Chrome on weekday mornings."></div>
+          <p>See what's locked<span>and how long is left</span></p>
+        </figure>
+        <figure class="screen">
+          <div class="phone"><img src="assets/screens/editor.webp" width="720" height="1489" loading="lazy" alt="Creating a block for Chrome from 9 AM to 1 PM on weekdays, with the Light unlock level."></div>
+          <p>Set up a block<span>in under a minute</span></p>
+        </figure>
+        <figure class="screen">
+          <div class="phone"><img src="assets/screens/lock.webp" width="720" height="1489" loading="lazy" alt="Lock screen: YouTube is locked until 7 AM, with a Go to home screen button."></div>
+          <p>Blocked apps stay shut<span>until the block ends</span></p>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="wrap">
+      <div class="privacy-band">
+        <div>
+          <h2>Private by design.</h2>
+          <p>Your blocks live on your phone and nowhere else. FocusLock doesn't know who you are, and it doesn't want to. <a href="privacy.html">Read the privacy policy</a>.</p>
+        </div>
+        <ul class="checks">
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg>No account, no sign-up</li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg>No ads and no tracking</li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg>Works offline</li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg>Never reads what's on your screen</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Install</span>
+        <h2>Up and running in two minutes.</h2>
+        <p>FocusLock isn't on the Play Store yet, so you install it from this page. Android asks a few extra questions for apps from the web. Here's what to tap.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Download the app</h3>
+          <p>Tap <strong>Download for Android</strong> on your phone. If your browser warns about the file, tap <strong>Download anyway</strong>.</p>
+        </li>
+        <li>
+          <h3>Install it</h3>
+          <p>Open the downloaded file. If Android asks, allow your browser to install apps, then tap <strong>Install</strong>. If Play Protect says it doesn't recognise the developer, tap <strong>More details</strong>, then <strong>Install anyway</strong>.</p>
+        </li>
+        <li>
+          <h3>Turn on the blocker</h3>
+          <p>Open FocusLock and tap <strong>Open Accessibility settings</strong>. Choose <strong>FocusLock</strong> and switch it on.</p>
+        </li>
+        <li class="warn">
+          <h3>Seeing "Restricted setting"?</h3>
+          <p>Android 13 and newer does this for apps installed from the web. Go to <strong>Settings → Apps → FocusLock</strong>, tap <strong>⋮</strong> at the top right, choose <strong>Allow restricted settings</strong>, then do step 3 again.</p>
+        </li>
+        <li>
+          <h3>Keep it running</h3>
+          <p>Some phones, like Tecno, Infinix, itel and Xiaomi, switch off apps to save battery. In <strong>Settings → Apps → FocusLock → Battery</strong>, choose <strong>Unrestricted</strong> (or allow autostart) so your blocks keep working.</p>
+        </li>
+      </ol>
+      <div class="why">
+        <h3>Why does FocusLock need Accessibility?</h3>
+        <p>It's the only way Android tells an app which app has just opened. FocusLock uses it for exactly that: it reads the name of the app on screen, checks it against your blocks, and shows the lock screen if needed. It doesn't read what's on the screen or what you type, and nothing is sent anywhere. Android's warning that it can "view and control screen" appears for every app that uses Accessibility; FocusLock only ever reads the app's name.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Get your hours back.</h2>
+        <p>Free, no account, and it takes two minutes to set up.</p>
+      </div>
+      <a class="btn btn-teal" href="https://github.com/dartengineer/Focus_lock/releases/latest/download/FocusLock.apk" data-download>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+        Download for Android
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="#install">How to install</a>
+    </div>
+    <p>FocusLock isn't on Google Play yet. Only download it from this website.</p>
+    <p class="checksum" data-checksum hidden>To check your download, its SHA-256 is <code data-sha></code></p>
+    <p>© 2026 FocusLock</p>
+  </div>
+</footer>
+
+<script type="module" src="js/site.js"></script>
+</body>
+</html>
